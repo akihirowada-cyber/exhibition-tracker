@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:25:47.675Z",
+  "updatedAt": "2026-12-01T07:30:44.992Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -822,6 +822,34 @@
         []
       ]
     },
+    "20261202_ものづくりワールド福岡": {
+      "naGoal": 8,
+      "days": [
+        {
+          "leadTgt": 500,
+          "leadAct": 0,
+          "naTgt": 32,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 500,
+          "leadAct": 0,
+          "naTgt": 32,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 600,
+          "leadAct": 0,
+          "naTgt": 32,
+          "naAct": 0
+        }
+      ],
+      "membersByDay": [
+        [],
+        [],
+        []
+      ]
+    },
     "20261209-10_イプロスAI-産業World": {
       "naGoal": 8,
       "days": [
@@ -1161,34 +1189,6 @@
             "na": 0
           }
         ],
-        [],
-        []
-      ]
-    },
-    "参考値（19期3Q）": {
-      "naGoal": 0.209550561786651,
-      "days": [
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        },
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        },
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        }
-      ],
-      "membersByDay": [
-        [],
         [],
         []
       ]
