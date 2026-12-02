@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:45:46.016Z",
+  "updatedAt": "2026-12-02T07:50:45.299Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -827,9 +827,9 @@
       "days": [
         {
           "leadTgt": 1210,
-          "leadAct": 899,
+          "leadAct": 1008,
           "naTgt": 56,
-          "naAct": 48
+          "naAct": 51
         },
         {
           "leadTgt": 1210,
@@ -856,7 +856,7 @@
           },
           {
             "name": "真鍋 優花",
-            "na": 2
+            "na": 5
           },
           {
             "name": "山﨑 隆雄",
@@ -1031,9 +1031,9 @@
       "days": [
         {
           "leadTgt": 450,
-          "leadAct": 478,
+          "leadAct": 514,
           "naTgt": 32,
-          "naAct": 17
+          "naAct": 18
         },
         {
           "leadTgt": 450,
@@ -1052,7 +1052,7 @@
         [
           {
             "name": "尾﨑 薫子",
-            "na": 5
+            "na": 6
           },
           {
             "name": "本山 朱奈",
