@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:10:46.299Z",
+  "updatedAt": "2026-12-02T08:15:45.022Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -827,9 +827,9 @@
       "days": [
         {
           "leadTgt": 1210,
-          "leadAct": 1025,
+          "leadAct": 1038,
           "naTgt": 56,
-          "naAct": 51
+          "naAct": 52
         },
         {
           "leadTgt": 1210,
@@ -872,7 +872,7 @@
           },
           {
             "name": "大熊 美稀",
-            "na": 3
+            "na": 4
           },
           {
             "name": "石井",
@@ -976,7 +976,7 @@
           "leadTgt": 670,
           "leadAct": 362,
           "naTgt": 48,
-          "naAct": 30
+          "naAct": 31
         },
         {
           "leadTgt": 670,
@@ -999,7 +999,7 @@
           },
           {
             "name": "河内 修人",
-            "na": 2
+            "na": 3
           },
           {
             "name": "藤原 崚",
@@ -1031,7 +1031,7 @@
       "days": [
         {
           "leadTgt": 450,
-          "leadAct": 514,
+          "leadAct": 516,
           "naTgt": 32,
           "naAct": 18
         },
