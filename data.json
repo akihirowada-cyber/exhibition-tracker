@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:55:45.011Z",
+  "updatedAt": "2026-12-02T08:00:45.006Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -827,9 +827,9 @@
       "days": [
         {
           "leadTgt": 1210,
-          "leadAct": 1008,
+          "leadAct": 1025,
           "naTgt": 56,
-          "naAct": 51
+          "naAct": 50
         },
         {
           "leadTgt": 1210,
@@ -852,7 +852,7 @@
           },
           {
             "name": "藤代 尚人",
-            "na": 11
+            "na": 10
           },
           {
             "name": "真鍋 優花",
@@ -974,9 +974,9 @@
       "days": [
         {
           "leadTgt": 670,
-          "leadAct": 321,
+          "leadAct": 362,
           "naTgt": 48,
-          "naAct": 23
+          "naAct": 30
         },
         {
           "leadTgt": 670,
@@ -995,15 +995,15 @@
         [
           {
             "name": "堀部 詩乃",
-            "na": 5
+            "na": 9
           },
           {
             "name": "河内 修人",
-            "na": 1
+            "na": 2
           },
           {
             "name": "藤原 崚",
-            "na": 1
+            "na": 3
           },
           {
             "name": "福田 駿也",
