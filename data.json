@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:25:45.973Z",
+  "updatedAt": "2026-12-02T06:30:49.141Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -827,9 +827,9 @@
       "days": [
         {
           "leadTgt": 1210,
-          "leadAct": 589,
+          "leadAct": 784,
           "naTgt": 56,
-          "naAct": 20
+          "naAct": 21
         },
         {
           "leadTgt": 1210,
@@ -880,7 +880,7 @@
           },
           {
             "name": "南條",
-            "na": 2
+            "na": 3
           }
         ],
         [],
@@ -947,7 +947,7 @@
           "leadTgt": 450,
           "leadAct": 433,
           "naTgt": 32,
-          "naAct": 20
+          "naAct": 17
         },
         {
           "leadTgt": 450,
@@ -978,7 +978,7 @@
           },
           {
             "name": "白 光明",
-            "na": 8
+            "na": 5
           },
           {
             "name": "金森",
