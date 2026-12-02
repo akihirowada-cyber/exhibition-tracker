@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:10:45.957Z",
+  "updatedAt": "2026-12-02T04:15:44.815Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -855,9 +855,9 @@
       "days": [
         {
           "leadTgt": 670,
-          "leadAct": 0,
+          "leadAct": 138,
           "naTgt": 48,
-          "naAct": 1
+          "naAct": 2
         },
         {
           "leadTgt": 670,
@@ -892,7 +892,7 @@
           },
           {
             "name": "大塚 歩",
-            "na": 0
+            "na": 1
           },
           {
             "name": "白神 則生",
