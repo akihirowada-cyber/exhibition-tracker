@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:20:45.091Z",
+  "updatedAt": "2026-12-02T02:25:45.639Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -822,7 +822,7 @@
         []
       ]
     },
-    "★新フォーマット（これをコピー） のコピー": {
+    "★新フォーマット（これをコピー） のコピー のコピー": {
       "naGoal": 8,
       "days": [
         {
@@ -846,6 +846,59 @@
       ],
       "membersByDay": [
         [],
+        [],
+        []
+      ]
+    },
+    "20261202_Japan Build不動産テック": {
+      "naGoal": 8,
+      "days": [
+        {
+          "leadTgt": 670,
+          "leadAct": 0,
+          "naTgt": 48,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 670,
+          "leadAct": 0,
+          "naTgt": 48,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 670,
+          "leadAct": 0,
+          "naTgt": 48,
+          "naAct": 0
+        }
+      ],
+      "membersByDay": [
+        [
+          {
+            "name": "堀部 詩乃",
+            "na": 0
+          },
+          {
+            "name": "河内 修人",
+            "na": 0
+          },
+          {
+            "name": "藤原 崚",
+            "na": 0
+          },
+          {
+            "name": "福田 駿也",
+            "na": 0
+          },
+          {
+            "name": "大塚 歩",
+            "na": 0
+          },
+          {
+            "name": "白神 則生",
+            "na": 0
+          }
+        ],
         [],
         []
       ]
@@ -1153,34 +1206,6 @@
             "na": 0
           }
         ],
-        [],
-        []
-      ]
-    },
-    "これをコピー": {
-      "naGoal": 0,
-      "days": [
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        },
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        },
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        }
-      ],
-      "membersByDay": [
-        [],
         [],
         []
       ]
