@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:30:44.908Z",
+  "updatedAt": "2026-12-04T09:35:46.020Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -1008,7 +1008,7 @@
           "leadTgt": 670,
           "leadAct": 448,
           "naTgt": 48,
-          "naAct": 33
+          "naAct": 37
         }
       ],
       "membersByDay": [
@@ -1095,11 +1095,11 @@
           },
           {
             "name": "岩崎 琢",
-            "na": 0
+            "na": 2
           },
           {
             "name": "井上 雅仁",
-            "na": 7
+            "na": 9
           },
           {
             "name": "井上",
