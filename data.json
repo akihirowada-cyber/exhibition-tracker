@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:10:45.924Z",
+  "updatedAt": "2026-12-04T05:15:45.625Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -841,7 +841,7 @@
           "leadTgt": 1210,
           "leadAct": 397,
           "naTgt": 56,
-          "naAct": 33
+          "naAct": 37
         }
       ],
       "membersByDay": [
@@ -956,7 +956,7 @@
           },
           {
             "name": "杉山 真穂",
-            "na": 1
+            "na": 5
           },
           {
             "name": "梅田 流星",
@@ -1004,7 +1004,7 @@
           "leadTgt": 670,
           "leadAct": 201,
           "naTgt": 48,
-          "naAct": 20
+          "naAct": 22
         }
       ],
       "membersByDay": [
@@ -1083,7 +1083,7 @@
           },
           {
             "name": "金城 宇宙",
-            "na": 0
+            "na": 2
           },
           {
             "name": "境入 健太",
