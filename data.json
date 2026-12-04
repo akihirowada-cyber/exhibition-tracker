@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:15:45.193Z",
+  "updatedAt": "2026-12-04T07:20:45.116Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -1129,9 +1129,9 @@
         },
         {
           "leadTgt": 600,
-          "leadAct": 454,
+          "leadAct": 489,
           "naTgt": 32,
-          "naAct": 18
+          "naAct": 19
         }
       ],
       "membersByDay": [
@@ -1182,7 +1182,7 @@
         [
           {
             "name": "城丸 巧将",
-            "na": 1
+            "na": 2
           },
           {
             "name": "田上 侑樹",
