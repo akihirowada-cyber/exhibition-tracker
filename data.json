@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:00:45.013Z",
+  "updatedAt": "2026-12-04T06:05:46.159Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -841,7 +841,7 @@
           "leadTgt": 1210,
           "leadAct": 397,
           "naTgt": 56,
-          "naAct": 52
+          "naAct": 53
         }
       ],
       "membersByDay": [
@@ -960,7 +960,7 @@
           },
           {
             "name": "梅田 流星",
-            "na": 6
+            "na": 7
           },
           {
             "name": "石塚 勝千",
