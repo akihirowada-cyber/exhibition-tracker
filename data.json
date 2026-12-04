@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:00:45.212Z",
+  "updatedAt": "2026-12-04T05:05:47.283Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -841,7 +841,7 @@
           "leadTgt": 1210,
           "leadAct": 397,
           "naTgt": 56,
-          "naAct": 19
+          "naAct": 22
         }
       ],
       "membersByDay": [
@@ -952,7 +952,7 @@
           },
           {
             "name": "石井 貫大",
-            "na": 0
+            "na": 3
           },
           {
             "name": "杉山 真穂",
