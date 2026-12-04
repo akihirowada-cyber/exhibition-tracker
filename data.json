@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:20:45.116Z",
+  "updatedAt": "2026-12-04T07:25:47.281Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -1006,9 +1006,9 @@
         },
         {
           "leadTgt": 670,
-          "leadAct": 354,
+          "leadAct": 424,
           "naTgt": 48,
-          "naAct": 26
+          "naAct": 27
         }
       ],
       "membersByDay": [
@@ -1099,7 +1099,7 @@
           },
           {
             "name": "井上 雅仁",
-            "na": 5
+            "na": 6
           },
           {
             "name": "井上",
