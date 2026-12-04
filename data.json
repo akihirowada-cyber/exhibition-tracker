@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:45:45.337Z",
+  "updatedAt": "2026-12-04T05:50:45.361Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -1131,7 +1131,7 @@
           "leadTgt": 600,
           "leadAct": 258,
           "naTgt": 32,
-          "naAct": 15
+          "naAct": 16
         }
       ],
       "membersByDay": [
@@ -1186,7 +1186,7 @@
           },
           {
             "name": "田上 侑樹",
-            "na": 3
+            "na": 4
           },
           {
             "name": "Choi Chang Yeong",
