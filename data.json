@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:10:45.927Z",
+  "updatedAt": "2026-12-04T08:15:45.477Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -841,7 +841,7 @@
           "leadTgt": 1210,
           "leadAct": 1411,
           "naTgt": 56,
-          "naAct": 98
+          "naAct": 103
         }
       ],
       "membersByDay": [
@@ -968,7 +968,7 @@
           },
           {
             "name": "渡邉 楓",
-            "na": 5
+            "na": 10
           },
           {
             "name": "石井",
