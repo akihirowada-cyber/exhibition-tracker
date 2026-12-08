@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:05:46.816Z",
+  "updatedAt": "2026-12-08T09:10:47.195Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -822,6 +822,34 @@
         []
       ]
     },
+    "20261216_グリーンマテリアル": {
+      "naGoal": 8,
+      "days": [
+        {
+          "leadTgt": 550,
+          "leadAct": 0,
+          "naTgt": 40,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 550,
+          "leadAct": 0,
+          "naTgt": 40,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 700,
+          "leadAct": 0,
+          "naTgt": 40,
+          "naAct": 0
+        }
+      ],
+      "membersByDay": [
+        [],
+        [],
+        []
+      ]
+    },
     "20261202_Japan Build建設DX": {
       "naGoal": 8,
       "days": [
@@ -1420,47 +1448,6 @@
       ],
       "membersByDay": [
         [],
-        [],
-        []
-      ]
-    },
-    "【テスト】これをコピー": {
-      "naGoal": 0,
-      "days": [
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        },
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        },
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        }
-      ],
-      "membersByDay": [
-        [
-          {
-            "name": "コンパニオン4",
-            "na": 0
-          },
-          {
-            "name": "コンパニオン5",
-            "na": 0
-          },
-          {
-            "name": "コンパニオン6",
-            "na": 0
-          }
-        ],
         [],
         []
       ]
