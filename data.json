@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:50:45.583Z",
+  "updatedAt": "2026-12-09T08:00:45.881Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -1236,9 +1236,9 @@
       "days": [
         {
           "leadTgt": 405,
-          "leadAct": 616,
+          "leadAct": 644,
           "naTgt": 40,
-          "naAct": 42
+          "naAct": 44
         },
         {
           "leadTgt": 405,
@@ -1265,7 +1265,7 @@
           },
           {
             "name": "尾近 秀斗",
-            "na": 7
+            "na": 9
           },
           {
             "name": "中村 奏女",
