@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:20:56.541Z",
+  "updatedAt": "2026-12-11T06:25:45.571Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -822,6 +822,34 @@
         []
       ]
     },
+    "20261216-17_Eight EXPO2026冬": {
+      "naGoal": 8,
+      "days": [
+        {
+          "leadTgt": 32,
+          "leadAct": 0,
+          "naTgt": 0,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 32,
+          "leadAct": 0,
+          "naTgt": 0,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 0,
+          "leadAct": 0,
+          "naTgt": 0,
+          "naAct": 0
+        }
+      ],
+      "membersByDay": [
+        [],
+        [],
+        []
+      ]
+    },
     "20261216_グリーンマテリアル": {
       "naGoal": 8,
       "days": [
@@ -1501,34 +1529,6 @@
             "na": 7
           }
         ]
-      ]
-    },
-    "新フォーマット（これをコピー）": {
-      "naGoal": 0,
-      "days": [
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        },
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        },
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        }
-      ],
-      "membersByDay": [
-        [],
-        [],
-        []
       ]
     }
   }
