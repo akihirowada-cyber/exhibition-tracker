@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:52:49.537Z",
+  "updatedAt": "2026-12-15T08:57:36.417Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -904,19 +904,19 @@
       "naGoal": 8,
       "days": [
         {
-          "leadTgt": 550,
-          "leadAct": 657,
+          "leadTgt": 1000,
+          "leadAct": 786,
           "naTgt": 48,
-          "naAct": 43
+          "naAct": 44
         },
         {
-          "leadTgt": 550,
+          "leadTgt": 1000,
           "leadAct": 0,
           "naTgt": 48,
           "naAct": 0
         },
         {
-          "leadTgt": 700,
+          "leadTgt": 0,
           "leadAct": 0,
           "naTgt": 0,
           "naAct": 0
@@ -942,7 +942,7 @@
           },
           {
             "name": "小牧 音雄",
-            "na": 6
+            "na": 7
           },
           {
             "name": "藤山 愛里",
