@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:40:45.077Z",
+  "updatedAt": "2026-12-15T10:45:45.405Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -822,6 +822,47 @@
         []
       ]
     },
+    "20261216-17_StartupJAPAN": {
+      "naGoal": 11,
+      "days": [
+        {
+          "leadTgt": 550,
+          "leadAct": 0,
+          "naTgt": 33,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 550,
+          "leadAct": 0,
+          "naTgt": 33,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 700,
+          "leadAct": 0,
+          "naTgt": 33,
+          "naAct": 0
+        }
+      ],
+      "membersByDay": [
+        [
+          {
+            "name": "鍛治 賢吾",
+            "na": 0
+          },
+          {
+            "name": "美濃部 遼",
+            "na": 0
+          },
+          {
+            "name": "國井 雄太郎",
+            "na": 0
+          }
+        ],
+        [],
+        []
+      ]
+    },
     "20261216-18_DX総合EXPO大阪": {
       "naGoal": 8,
       "days": [
@@ -1415,97 +1456,6 @@
           {
             "name": "酒井",
             "na": 0
-          }
-        ]
-      ]
-    },
-    "20261202_ものづくりワールド福岡": {
-      "naGoal": 8,
-      "days": [
-        {
-          "leadTgt": 450,
-          "leadAct": 516,
-          "naTgt": 32,
-          "naAct": 18
-        },
-        {
-          "leadTgt": 450,
-          "leadAct": 521,
-          "naTgt": 32,
-          "naAct": 20
-        },
-        {
-          "leadTgt": 600,
-          "leadAct": 503,
-          "naTgt": 32,
-          "naAct": 19
-        }
-      ],
-      "membersByDay": [
-        [
-          {
-            "name": "尾﨑 薫子",
-            "na": 6
-          },
-          {
-            "name": "本山 朱奈",
-            "na": 0
-          },
-          {
-            "name": "城 昂邦",
-            "na": 3
-          },
-          {
-            "name": "白 光明",
-            "na": 5
-          },
-          {
-            "name": "金森",
-            "na": 4
-          }
-        ],
-        [
-          {
-            "name": "有松 麻衣",
-            "na": 0
-          },
-          {
-            "name": "松本",
-            "na": 6
-          },
-          {
-            "name": "桑島 尚吾",
-            "na": 4
-          },
-          {
-            "name": "藤井 一起",
-            "na": 5
-          },
-          {
-            "name": "金森",
-            "na": 5
-          }
-        ],
-        [
-          {
-            "name": "城丸 巧将",
-            "na": 2
-          },
-          {
-            "name": "田上 侑樹",
-            "na": 5
-          },
-          {
-            "name": "Choi Chang Yeong",
-            "na": 2
-          },
-          {
-            "name": "白 光明",
-            "na": 5
-          },
-          {
-            "name": "金森",
-            "na": 5
           }
         ]
       ]
