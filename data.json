@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:00:45.212Z",
+  "updatedAt": "2026-12-15T02:05:46.544Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -822,6 +822,34 @@
         []
       ]
     },
+    "20261216-18_DX総合EXPO大阪": {
+      "naGoal": 8,
+      "days": [
+        {
+          "leadTgt": 320,
+          "leadAct": 0,
+          "naTgt": 32,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 320,
+          "leadAct": 0,
+          "naTgt": 32,
+          "naAct": 0
+        },
+        {
+          "leadTgt": 320,
+          "leadAct": 0,
+          "naTgt": 32,
+          "naAct": 0
+        }
+      ],
+      "membersByDay": [
+        [],
+        [],
+        []
+      ]
+    },
     "20261215-16_AIエージェント博": {
       "naGoal": 8,
       "days": [
@@ -1430,92 +1458,6 @@
             "na": 5
           }
         ]
-      ]
-    },
-    "20261209-10_イプロスAI-産業World": {
-      "naGoal": 8,
-      "days": [
-        {
-          "leadTgt": 405,
-          "leadAct": 648,
-          "naTgt": 40,
-          "naAct": 45
-        },
-        {
-          "leadTgt": 405,
-          "leadAct": 639,
-          "naTgt": 48,
-          "naAct": 41
-        },
-        {
-          "leadTgt": 0,
-          "leadAct": 0,
-          "naTgt": 0,
-          "naAct": 0
-        }
-      ],
-      "membersByDay": [
-        [
-          {
-            "name": "河野 泰治",
-            "na": 11
-          },
-          {
-            "name": "池 輝",
-            "na": 10
-          },
-          {
-            "name": "尾近 秀斗",
-            "na": 9
-          },
-          {
-            "name": "中村 奏女",
-            "na": 6
-          },
-          {
-            "name": "石井 楓真",
-            "na": 7
-          },
-          {
-            "name": "根守武尊",
-            "na": 2
-          }
-        ],
-        [
-          {
-            "name": "野村 和宏",
-            "na": 8
-          },
-          {
-            "name": "池ノ谷 有紀",
-            "na": 6
-          },
-          {
-            "name": "鈴木 果奈",
-            "na": 8
-          },
-          {
-            "name": "石川 あやの",
-            "na": 7
-          },
-          {
-            "name": "神名川 大雅",
-            "na": 4
-          },
-          {
-            "name": "石井 楓真",
-            "na": 7
-          },
-          {
-            "name": "末廣 純子",
-            "na": 0
-          },
-          {
-            "name": "根守武尊",
-            "na": 1
-          }
-        ],
-        []
       ]
     }
   }
