@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:06:36.573Z",
+  "updatedAt": "2026-12-15T09:10:45.777Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -905,9 +905,9 @@
       "days": [
         {
           "leadTgt": 1000,
-          "leadAct": 786,
+          "leadAct": 787,
           "naTgt": 48,
-          "naAct": 44
+          "naAct": 45
         },
         {
           "leadTgt": 1000,
@@ -930,7 +930,7 @@
           },
           {
             "name": "関口 生聖",
-            "na": 4
+            "na": 5
           },
           {
             "name": "金城 宇宙",
