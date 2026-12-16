@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:00:45.654Z",
+  "updatedAt": "2026-12-16T07:05:45.436Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -954,7 +954,7 @@
           "leadTgt": 1000,
           "leadAct": 198,
           "naTgt": 48,
-          "naAct": 21
+          "naAct": 22
         },
         {
           "leadTgt": 0,
@@ -1005,7 +1005,7 @@
           },
           {
             "name": "岩井 創志",
-            "na": 1
+            "na": 2
           },
           {
             "name": "眞﨑 裕介",
@@ -1040,7 +1040,7 @@
       "days": [
         {
           "leadTgt": 32,
-          "leadAct": 33,
+          "leadAct": 34,
           "naTgt": 0,
           "naAct": 0
         },
