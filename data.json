@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:50:45.918Z",
+  "updatedAt": "2026-12-16T02:55:45.578Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -952,9 +952,9 @@
         },
         {
           "leadTgt": 1000,
-          "leadAct": 0,
+          "leadAct": 198,
           "naTgt": 48,
-          "naAct": 0
+          "naAct": 1
         },
         {
           "leadTgt": 0,
@@ -1021,7 +1021,7 @@
           },
           {
             "name": "鈴木 麻世",
-            "na": 0
+            "na": 1
           },
           {
             "name": "太田 裕幸",
