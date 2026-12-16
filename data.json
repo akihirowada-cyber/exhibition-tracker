@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:11:24.882Z",
+  "updatedAt": "2026-12-16T06:15:45.569Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -868,9 +868,9 @@
       "days": [
         {
           "leadTgt": 320,
-          "leadAct": 180,
+          "leadAct": 342,
           "naTgt": 32,
-          "naAct": 1
+          "naAct": 2
         },
         {
           "leadTgt": 320,
@@ -901,7 +901,7 @@
           },
           {
             "name": "辻 健斗",
-            "na": 0
+            "na": 1
           },
           {
             "name": "小川 友花里",
