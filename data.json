@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:05:45.436Z",
+  "updatedAt": "2026-12-16T07:10:46.998Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -954,7 +954,7 @@
           "leadTgt": 1000,
           "leadAct": 198,
           "naTgt": 48,
-          "naAct": 22
+          "naAct": 23
         },
         {
           "leadTgt": 0,
@@ -1029,7 +1029,7 @@
           },
           {
             "name": "井上 愛梨",
-            "na": 1
+            "na": 2
           }
         ],
         []
@@ -1040,7 +1040,7 @@
       "days": [
         {
           "leadTgt": 32,
-          "leadAct": 34,
+          "leadAct": 35,
           "naTgt": 0,
           "naAct": 0
         },
