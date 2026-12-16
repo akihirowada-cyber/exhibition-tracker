@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:56:02.351Z",
+  "updatedAt": "2026-12-16T08:01:02.828Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -870,7 +870,7 @@
           "leadTgt": 320,
           "leadAct": 378,
           "naTgt": 32,
-          "naAct": 12
+          "naAct": 17
         },
         {
           "leadTgt": 320,
@@ -889,7 +889,7 @@
         [
           {
             "name": "杉本 慎吾",
-            "na": 1
+            "na": 6
           },
           {
             "name": "坂本 佳永",
@@ -952,7 +952,7 @@
         },
         {
           "leadTgt": 1000,
-          "leadAct": 700,
+          "leadAct": 712,
           "naTgt": 48,
           "naAct": 30
         },
@@ -1081,7 +1081,7 @@
       "days": [
         {
           "leadTgt": 500,
-          "leadAct": 0,
+          "leadAct": 688,
           "naTgt": 32,
           "naAct": 27
         },
