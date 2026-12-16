@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:00:45.635Z",
+  "updatedAt": "2026-12-16T09:05:45.192Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -823,24 +823,24 @@
       ]
     },
     "20261216-17_StartupJAPAN": {
-      "naGoal": 11,
+      "naGoal": 8,
       "days": [
         {
           "leadTgt": 550,
           "leadAct": 0,
-          "naTgt": 33,
+          "naTgt": 24,
           "naAct": 24
         },
         {
           "leadTgt": 550,
           "leadAct": 0,
-          "naTgt": 33,
+          "naTgt": 24,
           "naAct": 0
         },
         {
           "leadTgt": 700,
           "leadAct": 0,
-          "naTgt": 33,
+          "naTgt": 24,
           "naAct": 0
         }
       ],
