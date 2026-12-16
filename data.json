@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:35:49.289Z",
+  "updatedAt": "2026-12-16T07:40:47.510Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -1040,7 +1040,7 @@
       "days": [
         {
           "leadTgt": 32,
-          "leadAct": 36,
+          "leadAct": 37,
           "naTgt": 0,
           "naAct": 0
         },
@@ -1083,7 +1083,7 @@
           "leadTgt": 500,
           "leadAct": 0,
           "naTgt": 32,
-          "naAct": 24
+          "naAct": 26
         },
         {
           "leadTgt": 600,
@@ -1110,7 +1110,7 @@
           },
           {
             "name": "髙橋 佳瑶",
-            "na": 6
+            "na": 8
           },
           {
             "name": "横地 栞名",
