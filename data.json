@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:05:57.461Z",
+  "updatedAt": "2026-12-17T05:10:45.301Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -903,7 +903,7 @@
         },
         {
           "leadTgt": 320,
-          "leadAct": 102,
+          "leadAct": 199,
           "naTgt": 32,
           "naAct": 0
         },
@@ -1118,7 +1118,7 @@
           "leadTgt": 600,
           "leadAct": 0,
           "naTgt": 32,
-          "naAct": 24
+          "naAct": 27
         },
         {
           "leadTgt": 700,
@@ -1165,7 +1165,7 @@
         [
           {
             "name": "林 恭佑",
-            "na": 10
+            "na": 13
           },
           {
             "name": "森 美奈",
