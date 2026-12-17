@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:10:44.866Z",
+  "updatedAt": "2026-12-17T08:15:45.500Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -1147,11 +1147,11 @@
           "leadTgt": 600,
           "leadAct": 730,
           "naTgt": 32,
-          "naAct": 50
+          "naAct": 51
         },
         {
           "leadTgt": 700,
-          "leadAct": 0,
+          "leadAct": 596,
           "naTgt": 40,
           "naAct": 0
         }
@@ -1206,7 +1206,7 @@
           },
           {
             "name": "増田 智耶",
-            "na": 8
+            "na": 9
           },
           {
             "name": "井上",
