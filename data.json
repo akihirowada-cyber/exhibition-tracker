@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:15:45.102Z",
+  "updatedAt": "2026-12-17T07:20:45.830Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -905,7 +905,7 @@
           "leadTgt": 320,
           "leadAct": 296,
           "naTgt": 32,
-          "naAct": 6
+          "naAct": 17
         },
         {
           "leadTgt": 320,
@@ -944,15 +944,15 @@
         [
           {
             "name": "松永 洋紀",
-            "na": 6
+            "na": 5
           },
           {
             "name": "裏崎 宏河",
-            "na": 0
+            "na": 6
           },
           {
             "name": "須藤 雄平",
-            "na": 0
+            "na": 6
           },
           {
             "name": "筒井 隆文",
@@ -1145,7 +1145,7 @@
         },
         {
           "leadTgt": 600,
-          "leadAct": 642,
+          "leadAct": 652,
           "naTgt": 32,
           "naAct": 41
         },
