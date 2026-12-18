@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:45:44.946Z",
+  "updatedAt": "2026-12-18T07:50:45.304Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -911,7 +911,7 @@
           "leadTgt": 320,
           "leadAct": 603,
           "naTgt": 32,
-          "naAct": 25
+          "naAct": 32
         }
       ],
       "membersByDay": [
@@ -978,7 +978,7 @@
           },
           {
             "name": "森 集",
-            "na": 2
+            "na": 9
           },
           {
             "name": "浅野 実沙希",
