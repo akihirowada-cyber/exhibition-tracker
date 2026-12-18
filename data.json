@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:25:46.022Z",
+  "updatedAt": "2026-12-18T04:30:44.857Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -1178,7 +1178,7 @@
           "leadTgt": 700,
           "leadAct": 596,
           "naTgt": 40,
-          "naAct": 21
+          "naAct": 23
         }
       ],
       "membersByDay": [
@@ -1249,7 +1249,7 @@
           },
           {
             "name": "髙木 崇佑",
-            "na": 0
+            "na": 2
           },
           {
             "name": "菅井 隆成",
