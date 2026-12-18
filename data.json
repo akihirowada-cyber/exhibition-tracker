@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:20:45.160Z",
+  "updatedAt": "2026-12-18T10:25:45.813Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -909,7 +909,7 @@
         },
         {
           "leadTgt": 320,
-          "leadAct": 603,
+          "leadAct": 632,
           "naTgt": 32,
           "naAct": 32
         }
