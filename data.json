@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:20:45.007Z",
+  "updatedAt": "2026-12-18T05:25:45.068Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -911,7 +911,7 @@
           "leadTgt": 320,
           "leadAct": 295,
           "naTgt": 32,
-          "naAct": 3
+          "naAct": 5
         }
       ],
       "membersByDay": [
@@ -970,11 +970,11 @@
         [
           {
             "name": "永井 勇吾",
-            "na": 1
+            "na": 2
           },
           {
             "name": "蔡 嗣閣",
-            "na": 0
+            "na": 1
           },
           {
             "name": "森 集",
