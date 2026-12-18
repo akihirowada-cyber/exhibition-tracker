@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:50:45.304Z",
+  "updatedAt": "2026-12-18T07:55:44.900Z",
   "sheets": {
     "目次": {
       "naGoal": 0,
@@ -1180,9 +1180,9 @@
         },
         {
           "leadTgt": 700,
-          "leadAct": 596,
+          "leadAct": 536,
           "naTgt": 40,
-          "naAct": 37
+          "naAct": 38
         }
       ],
       "membersByDay": [
@@ -1257,7 +1257,7 @@
           },
           {
             "name": "菅井 隆成",
-            "na": 12
+            "na": 13
           },
           {
             "name": "吉成 晃佑",
